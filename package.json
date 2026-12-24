@@ -1,0 +1,9 @@
+{
+  "name": "awesome-link-in-bio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Link in bio tools compared, an in-app browser detector and link reference sheets.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test", "readme": "node scripts/build-tables.js" }
+}

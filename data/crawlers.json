@@ -1,0 +1,134 @@
+[
+  {
+    "token": "facebookexternalhit",
+    "operator": "Meta",
+    "purpose": "Title, description and image of shared links",
+    "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers"
+  },
+  {
+    "token": "meta-externalagent",
+    "operator": "Meta",
+    "purpose": "Training AI models or indexing content for products",
+    "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers"
+  },
+  {
+    "token": "meta-externalads",
+    "operator": "Meta",
+    "purpose": "Advertising and other business products",
+    "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers"
+  },
+  {
+    "token": "meta-externalfetcher",
+    "operator": "Meta",
+    "purpose": "Single links a user asks for, in AI features",
+    "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers"
+  },
+  {
+    "token": "meta-webindexer",
+    "operator": "Meta",
+    "purpose": "Search results of Meta AI",
+    "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers"
+  },
+  {
+    "token": "Twitterbot",
+    "operator": "X",
+    "purpose": "Card previews",
+    "docs": null
+  },
+  {
+    "token": "LinkedInBot",
+    "operator": "LinkedIn",
+    "purpose": "Link previews",
+    "docs": null
+  },
+  {
+    "token": "TelegramBot",
+    "operator": "Telegram",
+    "purpose": "Link previews",
+    "docs": null
+  },
+  {
+    "token": "WhatsApp",
+    "operator": "Meta",
+    "purpose": "Link previews fetched by the sender's client",
+    "docs": null
+  },
+  {
+    "token": "Discordbot",
+    "operator": "Discord",
+    "purpose": "Embeds",
+    "docs": null
+  },
+  {
+    "token": "Slackbot-LinkExpanding",
+    "operator": "Slack",
+    "purpose": "Link unfurling",
+    "docs": "https://api.slack.com/robots"
+  },
+  {
+    "token": "Pinterestbot",
+    "operator": "Pinterest",
+    "purpose": "Pin and Rich Pin data",
+    "docs": null
+  },
+  {
+    "token": "Snapchat",
+    "operator": "Snapchat",
+    "purpose": "In-app browser and previews share this token: check for a mobile OS to tell them apart",
+    "docs": null
+  },
+  {
+    "token": "Bytespider",
+    "operator": "ByteDance",
+    "purpose": "General crawling",
+    "docs": null
+  },
+  {
+    "token": "Applebot",
+    "operator": "Apple",
+    "purpose": "Siri, Spotlight and Safari suggestions",
+    "docs": "https://support.apple.com/en-us/119829"
+  },
+  {
+    "token": "Googlebot",
+    "operator": "Google",
+    "purpose": "Search indexing",
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+  },
+  {
+    "token": "bingbot",
+    "operator": "Microsoft",
+    "purpose": "Search indexing",
+    "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+  },
+  {
+    "token": "GPTBot",
+    "operator": "OpenAI",
+    "purpose": "Model training",
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "token": "OAI-SearchBot",
+    "operator": "OpenAI",
+    "purpose": "ChatGPT search results",
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "token": "ChatGPT-User",
+    "operator": "OpenAI",
+    "purpose": "Fetches started by a user",
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "token": "ClaudeBot",
+    "operator": "Anthropic",
+    "purpose": "Model training",
+    "docs": null
+  },
+  {
+    "token": "PerplexityBot",
+    "operator": "Perplexity",
+    "purpose": "Search results",
+    "docs": "https://docs.perplexity.ai/guides/bots"
+  }
+]

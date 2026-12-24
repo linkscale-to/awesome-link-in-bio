@@ -1,0 +1,435 @@
+[
+  {
+    "name": "AllMyLinks",
+    "url": "https://allmylinks.com",
+    "category": "link-in-bio",
+    "description": "Free profile that gathers social accounts, websites and contact links on one page.",
+    "freePlan": true,
+    "entryPlan": null,
+    "entryPrice": null,
+    "currency": null,
+    "customDomainFrom": null,
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "Google Analytics"
+    ],
+    "api": null,
+    "mcp": null,
+    "verifiedAt": "2026-11-14",
+    "sources": [
+      "https://allmylinks.com/",
+      "https://allmylinks.com/terms"
+    ]
+  },
+  {
+    "name": "Beacons",
+    "url": "https://beacons.ai",
+    "category": "link-in-bio",
+    "description": "Creator platform with a bio page, store, email marketing, media kit and Instagram DM automation.",
+    "freePlan": true,
+    "entryPlan": "Creator",
+    "entryPrice": 10,
+    "currency": "USD",
+    "customDomainFrom": "Creator",
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "TikTok",
+      "Pinterest",
+      "Google Analytics"
+    ],
+    "api": null,
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://beacons.ai/i/pricing"
+    ]
+  },
+  {
+    "name": "Bitly",
+    "url": "https://bitly.com",
+    "category": "link-shortener",
+    "description": "Short links, QR codes, bio pages and click analytics.",
+    "freePlan": true,
+    "entryPlan": "Growth",
+    "entryPrice": 35,
+    "currency": "USD",
+    "customDomainFrom": "Growth",
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": null,
+    "api": "Every plan, monthly request quota",
+    "mcp": "Hosted, no extra subscription",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://bitly.com/pages/pricing",
+      "https://bitly.com/pages/ai/mcp/"
+    ]
+  },
+  {
+    "name": "Dub",
+    "url": "https://dub.co",
+    "category": "link-shortener",
+    "description": "Short links with attribution, conversion tracking and a partner program. Open source core.",
+    "freePlan": true,
+    "entryPlan": "Pro",
+    "entryPrice": 30,
+    "currency": "USD",
+    "customDomainFrom": "Free",
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": null,
+    "api": "Every plan, Free included",
+    "mcp": "Remote servers for Links and Partners",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://dub.co/pricing/links",
+      "https://dub.co/help/article/what-is-a-workspace"
+    ]
+  },
+  {
+    "name": "GetAllMyLinks",
+    "url": "https://getallmylinks.com",
+    "category": "creator-links",
+    "description": "Bio pages and direct links for creators and agencies, with a deep link, link protection and a geo filter.",
+    "freePlan": true,
+    "entryPlan": "Creator",
+    "entryPrice": 9,
+    "currency": "USD",
+    "customDomainFrom": "Creator",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "TikTok",
+      "X",
+      "Reddit",
+      "Facebook",
+      "Threads",
+      "Snapchat",
+      "Telegram"
+    ],
+    "botFiltering": true,
+    "adPixels": [
+      "Meta"
+    ],
+    "api": "Analytics API on Agency",
+    "mcp": "Yes, plan not stated",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://try.getallmylinks.com/pricing",
+      "https://try.getallmylinks.com/deeplink"
+    ]
+  },
+  {
+    "name": "hoo.be",
+    "url": "https://hoo.be",
+    "category": "link-in-bio",
+    "description": "Bio pages with a shop tab, tips, embeds and an agency dashboard.",
+    "freePlan": true,
+    "entryPlan": "Pro",
+    "entryPrice": 9.99,
+    "currency": "USD",
+    "customDomainFrom": "Premium",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "TikTok"
+    ],
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "TikTok",
+      "Google Analytics"
+    ],
+    "api": null,
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://hoo.be/pricing"
+    ]
+  },
+  {
+    "name": "Link.me",
+    "url": "https://link.me",
+    "category": "link-in-bio",
+    "description": "Bio page combined with cross posting, DM automation, lead capture and selling.",
+    "freePlan": true,
+    "entryPlan": "Plus",
+    "entryPrice": 9.99,
+    "currency": "USD",
+    "customDomainFrom": null,
+    "outsideInAppBrowser": [
+      "Instagram",
+      "Threads"
+    ],
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "TikTok",
+      "Google Analytics"
+    ],
+    "api": "No public API",
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://link.me/pricing"
+    ]
+  },
+  {
+    "name": "Linko",
+    "url": "https://linko.me",
+    "category": "link-shortener",
+    "description": "Short links, QR codes, bio pages, file sharing and click analytics.",
+    "freePlan": true,
+    "entryPlan": "Starter",
+    "entryPrice": 12,
+    "currency": "USD",
+    "customDomainFrom": "Starter",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "Threads",
+      "Messenger"
+    ],
+    "botFiltering": true,
+    "adPixels": [
+      "Meta",
+      "Google Analytics",
+      "Google Ads",
+      "TikTok",
+      "LinkedIn",
+      "Pinterest"
+    ],
+    "api": "REST on every plan, rate limited",
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://linko.me/pricing"
+    ]
+  },
+  {
+    "name": "LinkScale",
+    "url": "https://linkscale.to",
+    "category": "creator-links",
+    "description": "Landing pages, direct links and deep links for creators and agencies, with bot filtering, routing, pixels and team roles.",
+    "freePlan": false,
+    "entryPlan": "Essential",
+    "entryPrice": 9,
+    "currency": "USD",
+    "customDomainFrom": "Creator",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "TikTok",
+      "X",
+      "Snapchat",
+      "Threads",
+      "Facebook",
+      "Reddit",
+      "Telegram",
+      "Lemon8",
+      "Bluesky"
+    ],
+    "botFiltering": true,
+    "adPixels": [
+      "Meta",
+      "Google Analytics",
+      "TikTok",
+      "Google Ads",
+      "LinkedIn",
+      "Pinterest",
+      "X",
+      "Snapchat"
+    ],
+    "api": "From Creator ($39)",
+    "mcp": "Hosted, every plan",
+    "verifiedAt": "2026-11-17",
+    "sources": [
+      "https://linkscale.to/pricing",
+      "https://linkscale.to/features/deeplinks",
+      "https://linkscale.to/mcp"
+    ]
+  },
+  {
+    "name": "Linktree",
+    "url": "https://linktr.ee",
+    "category": "link-in-bio",
+    "description": "One page of links with analytics, selling tools, social scheduling and Instagram auto replies.",
+    "freePlan": true,
+    "entryPlan": "Starter",
+    "entryPrice": 6.75,
+    "currency": "EUR",
+    "customDomainFrom": null,
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "Google Analytics"
+    ],
+    "api": "Partner program only",
+    "mcp": "Official server on Premium",
+    "verifiedAt": "2026-11-14",
+    "sources": [
+      "https://linktr.ee/s/pricing",
+      "https://linktr.ee/help/articles/5434140-about-paid-plan-features"
+    ]
+  },
+  {
+    "name": "OnLynk",
+    "url": "https://onlynk.me",
+    "category": "creator-links",
+    "description": "Bio and smart links that open in the native app or default browser, with bot filtering and geo rules.",
+    "freePlan": true,
+    "entryPlan": "Creator",
+    "entryPrice": 9,
+    "currency": "USD",
+    "customDomainFrom": "Creator",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "Threads",
+      "Facebook",
+      "X",
+      "Telegram",
+      "LinkedIn",
+      "YouTube",
+      "TikTok",
+      "Snapchat"
+    ],
+    "botFiltering": true,
+    "adPixels": [
+      "Meta"
+    ],
+    "api": "REST on Agency plans",
+    "mcp": "Hosted, Agency plans",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://onlynk.me/",
+      "https://docs.onlynk.me/features/deeplink/"
+    ]
+  },
+  {
+    "name": "oopsie.bio",
+    "url": "https://oopsie.bio",
+    "category": "creator-links",
+    "description": "Bio pages for creators and agencies that open outside in-app browsers.",
+    "freePlan": true,
+    "entryPlan": "Plus",
+    "entryPrice": 10,
+    "currency": "USD",
+    "customDomainFrom": null,
+    "outsideInAppBrowser": [
+      "Instagram",
+      "TikTok",
+      "X"
+    ],
+    "botFiltering": null,
+    "adPixels": null,
+    "api": "REST on paid plans",
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://oopsie.bio/"
+    ]
+  },
+  {
+    "name": "Rebrandly",
+    "url": "https://www.rebrandly.com",
+    "category": "link-shortener",
+    "description": "Branded short links on custom domains, QR codes, link galleries and analytics.",
+    "freePlan": true,
+    "entryPlan": "Essentials",
+    "entryPrice": 16,
+    "currency": "USD",
+    "customDomainFrom": "Free",
+    "outsideInAppBrowser": null,
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "Google",
+      "X",
+      "LinkedIn"
+    ],
+    "api": "Every plan, rate limited",
+    "mcp": "Every plan, API key",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://www.rebrandly.com/pricing",
+      "https://developers.rebrandly.com/docs/mcp-server"
+    ]
+  },
+  {
+    "name": "Short.io",
+    "url": "https://short.io",
+    "category": "link-shortener",
+    "description": "Branded short links on custom domains with targeting rules, QR codes and link bundles.",
+    "freePlan": true,
+    "entryPlan": "Hobby",
+    "entryPrice": 5,
+    "currency": "USD",
+    "customDomainFrom": "Free",
+    "outsideInAppBrowser": [
+      "Instagram"
+    ],
+    "botFiltering": null,
+    "adPixels": [
+      "Meta",
+      "AdRoll"
+    ],
+    "api": "REST on every plan",
+    "mcp": "Yes, API key",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://short.io/pricing"
+    ]
+  },
+  {
+    "name": "slt.bio",
+    "url": "https://slt.bio",
+    "category": "creator-links",
+    "description": "Bio pages for adult creators and their agencies, with bot filtering.",
+    "freePlan": true,
+    "entryPlan": "Basic",
+    "entryPrice": 4.99,
+    "currency": "GBP",
+    "customDomainFrom": "Plus",
+    "outsideInAppBrowser": [
+      "Instagram",
+      "Threads",
+      "Facebook",
+      "TikTok",
+      "Snapchat"
+    ],
+    "botFiltering": true,
+    "adPixels": null,
+    "api": "Read-only on Pro and Agency",
+    "mcp": "Yes",
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://slt.bio/pricing",
+      "https://slt.bio/docs/mcp"
+    ]
+  },
+  {
+    "name": "Supalink",
+    "url": "https://www.supalink.ai",
+    "category": "creator-links",
+    "description": "Bio pages with a deep link and OnlyFans and Fanvue revenue by traffic source.",
+    "freePlan": true,
+    "entryPlan": "Creator",
+    "entryPrice": 9,
+    "currency": "EUR",
+    "customDomainFrom": "Creator",
+    "outsideInAppBrowser": [
+      "Instagram"
+    ],
+    "botFiltering": null,
+    "adPixels": null,
+    "api": "Agency plan",
+    "mcp": null,
+    "verifiedAt": "2026-11-13",
+    "sources": [
+      "https://www.supalink.ai/"
+    ]
+  }
+]
