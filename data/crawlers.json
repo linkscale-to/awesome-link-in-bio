@@ -123,7 +123,19 @@
     "token": "ClaudeBot",
     "operator": "Anthropic",
     "purpose": "Model training",
-    "docs": null
+    "docs": "https://support.claude.com/en/articles/8896518"
+  },
+  {
+    "token": "Claude-User",
+    "operator": "Anthropic",
+    "purpose": "Fetches started by a user",
+    "docs": "https://support.claude.com/en/articles/8896518"
+  },
+  {
+    "token": "Claude-SearchBot",
+    "operator": "Anthropic",
+    "purpose": "Search index of Claude",
+    "docs": "https://support.claude.com/en/articles/8896518"
   },
   {
     "token": "PerplexityBot",

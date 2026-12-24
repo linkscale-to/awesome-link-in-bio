@@ -38,3 +38,9 @@ defaults:
     values: { description: "When to use 307 and 308 redirects, and why Chrome shows a 307 Internal Redirect that your server never sent." }
   - scope: { path: "guides/ahrefsbot.md" }
     values: { description: "What AhrefsBot is, how to slow it, block it or verify it, and how to keep SEO crawlers out of your click counts." }
+  - scope: { path: "guides/ai-crawlers-robots-txt.md" }
+    values: { description: "Which AI crawlers train models, which ones feed AI search, and three robots.txt policies to copy. With the names used by each company." }
+  - scope: { path: "guides/facebook-sharing-debugger.md" }
+    values: { description: "Clear an old Facebook link preview, read each line of the Sharing Debugger, and fix a 403 when your page works for everyone else." }
+  - scope: { path: "guides/noreferrer-noopener-referrer-policy.md" }
+    values: { description: "What noopener, noreferrer and strict-origin-when-cross-origin do, and why noreferrer makes your visits show up as direct traffic." }

@@ -186,7 +186,9 @@ When you share a link, bots open it before people do. They inflate click counts 
 | `GPTBot` | OpenAI | Model training | [official](https://platform.openai.com/docs/bots) |
 | `OAI-SearchBot` | OpenAI | ChatGPT search results | [official](https://platform.openai.com/docs/bots) |
 | `ChatGPT-User` | OpenAI | Fetches started by a user | [official](https://platform.openai.com/docs/bots) |
-| `ClaudeBot` | Anthropic | Model training | not stated |
+| `ClaudeBot` | Anthropic | Model training | [official](https://support.claude.com/en/articles/8896518) |
+| `Claude-User` | Anthropic | Fetches started by a user | [official](https://support.claude.com/en/articles/8896518) |
+| `Claude-SearchBot` | Anthropic | Search index of Claude | [official](https://support.claude.com/en/articles/8896518) |
 | `PerplexityBot` | Perplexity | Search results | [official](https://docs.perplexity.ai/guides/bots) |
 | `AhrefsBot` | Ahrefs | Link index of the Ahrefs SEO tools | [official](https://ahrefs.com/robot/site-audit) |
 <!-- /table -->
@@ -234,6 +236,9 @@ Lowercase only, hyphens instead of spaces, no personal data, and never on links 
 - [apple-app-site-association and assetlinks.json: setup and debug checklist](guides/apple-app-site-association.md)
 - [307 and 308 redirects: when to use them, and why Chrome shows a 307 you never set](guides/307-vs-308-redirect.md)
 - [AhrefsBot: what it is, and should you block it?](guides/ahrefsbot.md)
+- [GPTBot, ClaudeBot, meta-externalagent: which AI crawlers to allow](guides/ai-crawlers-robots-txt.md)
+- [Facebook Sharing Debugger: how to read it and clear an old preview](guides/facebook-sharing-debugger.md)
+- [noreferrer, noopener and strict-origin-when-cross-origin, in plain words](guides/noreferrer-noopener-referrer-policy.md)
 
 ## Directories
 
