@@ -15,7 +15,7 @@ Apple told developers in 2020 to [migrate from custom schemes](https://developer
 
 ## Why the link opens the website instead of the app
 
-Check in this order:
+Check in this order, or use the full [setup and debug checklist](apple-app-site-association.md):
 
 1. **The file is served wrong.** It needs `https`, a valid certificate, no redirect, and for Apple no `.json` extension.
 2. **A crawler rule blocks it.** Google lists a [`robots.txt` block on `/.well-known/`](https://support.google.com/google-ads/answer/16434983) among the common setup errors.

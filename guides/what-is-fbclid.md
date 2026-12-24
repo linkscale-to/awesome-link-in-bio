@@ -68,4 +68,4 @@ If you use the Pixel, run this only after it has loaded, otherwise it never sees
 
 **Is it only for ads?** No. It also shows up on links in ordinary posts and messages.
 
-**What is the difference with `gclid` and `ttclid`?** Same idea, other platforms: Google Ads and TikTok.
+**What is the difference with `gclid` and `ttclid`?** Same idea, other platforms: [Google Ads](gclid-gbraid-wbraid-msclkid.md) and [TikTok](what-is-ttclid.md).

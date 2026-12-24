@@ -130,5 +130,11 @@
     "operator": "Perplexity",
     "purpose": "Search results",
     "docs": "https://docs.perplexity.ai/guides/bots"
+  },
+  {
+    "token": "AhrefsBot",
+    "operator": "Ahrefs",
+    "purpose": "Link index of the Ahrefs SEO tools",
+    "docs": "https://ahrefs.com/robot/site-audit"
   }
 ]

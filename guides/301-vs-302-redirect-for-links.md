@@ -21,6 +21,8 @@ A 302 is not stored unless you ask for it, so each click comes back through you.
 | 307 | Temporary | No | Yes | Temporary move of an API |
 | 308 | Permanent | Yes | Yes | Permanent move of an API |
 
+The last two have [their own guide](307-vs-308-redirect.md), including the 307 that Chrome shows by itself.
+
 ## And for SEO?
 
 Google follows both. A 301 is a strong sign that the new address should replace the old one in results. A 302 is a weak one. A 302 that stays for a long time can end up treated as permanent. The mistake to avoid is a 302 on a real move, such as a new domain, because it slows the transfer down.

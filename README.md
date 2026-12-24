@@ -188,6 +188,7 @@ When you share a link, bots open it before people do. They inflate click counts 
 | `ChatGPT-User` | OpenAI | Fetches started by a user | [official](https://platform.openai.com/docs/bots) |
 | `ClaudeBot` | Anthropic | Model training | not stated |
 | `PerplexityBot` | Perplexity | Search results | [official](https://docs.perplexity.ai/guides/bots) |
+| `AhrefsBot` | Ahrefs | Link index of the Ahrefs SEO tools | [official](https://ahrefs.com/robot/site-audit) |
 <!-- /table -->
 
 Anyone can copy a user agent string. To trust a crawler, check its IP range or reverse DNS as its operator documents. For a much longer list, see [crawler-user-agents](https://github.com/monperrus/crawler-user-agents) and [isbot](https://github.com/omrilotan/isbot).
@@ -225,6 +226,14 @@ Lowercase only, hyphens instead of spaces, no personal data, and never on links 
 - [Static vs dynamic QR code: which one should you print?](guides/static-vs-dynamic-qr-code.md)
 - [301 vs 302 redirect: which one for short links and bio links?](guides/301-vs-302-redirect-for-links.md)
 - [Why your link shows more clicks than your site shows visits](guides/more-clicks-than-visits.md)
+- [What is ttclid, and what happens when it goes missing?](guides/what-is-ttclid.md)
+- [gclid, gbraid, wbraid and msclkid: what each click ID means](guides/gclid-gbraid-wbraid-msclkid.md)
+- [What is igsh in an Instagram link?](guides/what-is-igsh.md)
+- [What is dark social, and how do you measure it?](guides/dark-social.md)
+- [OG image size: the one format that works everywhere](guides/og-image-size.md)
+- [apple-app-site-association and assetlinks.json: setup and debug checklist](guides/apple-app-site-association.md)
+- [307 and 308 redirects: when to use them, and why Chrome shows a 307 you never set](guides/307-vs-308-redirect.md)
+- [AhrefsBot: what it is, and should you block it?](guides/ahrefsbot.md)
 
 ## Directories
 
