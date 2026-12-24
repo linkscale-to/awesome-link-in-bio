@@ -1,4 +1,40 @@
 title: Awesome Link in Bio
 description: Link in bio tools compared, plus short technical guides on in-app browsers, deep links, link previews and tracking parameters.
 theme: jekyll-theme-primer
+plugins: [jekyll-sitemap]
 exclude: [node_modules, test, scripts, package.json]
+defaults:
+  - scope: { path: "README.md" }
+    values: { description: "16 link in bio tools compared on prices, free plans, custom domains and APIs, with an in-app browser detector and link reference tables." }
+  - scope: { path: "guides/301-vs-302-redirect-for-links.md" }
+    values: { description: "Use 301 for a page that moved for good and 302 for short links, bio links and QR codes. A table of every redirect code and a command to check yours." }
+  - scope: { path: "guides/error-403-disallowed-useragent.md" }
+    values: { description: "Why Google sign-in fails with error 403 disallowed_useragent inside Instagram and TikTok, and how to fix it as a visitor or a site owner." }
+  - scope: { path: "guides/facebookexternalhit.md" }
+    values: { description: "What the facebookexternalhit crawler does, how it differs from Meta AI crawlers, and five checks when a link preview is missing." }
+  - scope: { path: "guides/more-clicks-than-visits.md" }
+    values: { description: "Your link shows more clicks than your site shows visits. The causes, how to spot bots and previews, and what to compare." }
+  - scope: { path: "guides/static-vs-dynamic-qr-code.md" }
+    values: { description: "Static QR codes never expire, dynamic ones can change destination and count scans. Which one to print, with the risks of each." }
+  - scope: { path: "guides/universal-links-vs-deep-links.md" }
+    values: { description: "Custom scheme, Universal Link or Android App Link: what each one does, and why a link opens the website instead of the app." }
+  - scope: { path: "guides/utm-parameters-best-practices.md" }
+    values: { description: "UTM naming rules that hold up with a team, with examples for bio links, stories and ads, and the mistakes that break reports." }
+  - scope: { path: "guides/what-is-fbclid.md" }
+    values: { description: "fbclid is the Facebook click ID. What it does, when to remove it, when to keep it, and the three problems it causes on a site." }
+  - scope: { path: "guides/what-is-ttclid.md" }
+    values: { description: "ttclid is the TikTok click ID. What it does, how long it is stored, and the three places where redirects and bio links lose it." }
+  - scope: { path: "guides/gclid-gbraid-wbraid-msclkid.md" }
+    values: { description: "What gclid, gbraid, wbraid and msclkid mean, when each one appears, and a one minute test to see if your links keep them." }
+  - scope: { path: "guides/what-is-igsh.md" }
+    values: { description: "igsh is the tag Instagram adds to shared links. What is known about it, how to remove it, and which link to use on your own pages." }
+  - scope: { path: "guides/dark-social.md" }
+    values: { description: "Dark social is traffic from links shared in private chats and emails. Why it shows as direct, and how to measure part of it." }
+  - scope: { path: "guides/og-image-size.md" }
+    values: { description: "Use 1200 x 630 pixels. Limits for Meta, X and LinkedIn, safe margins for the crop, the tags to copy, and how to refresh an old preview." }
+  - scope: { path: "guides/apple-app-site-association.md" }
+    values: { description: "Set up and debug apple-app-site-association and assetlinks.json: examples, commands, Apple cache, and why the browser still opens." }
+  - scope: { path: "guides/307-vs-308-redirect.md" }
+    values: { description: "When to use 307 and 308 redirects, and why Chrome shows a 307 Internal Redirect that your server never sent." }
+  - scope: { path: "guides/ahrefsbot.md" }
+    values: { description: "What AhrefsBot is, how to slow it, block it or verify it, and how to keep SEO crawlers out of your click counts." }
