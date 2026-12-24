@@ -222,6 +222,9 @@ Lowercase only, hyphens instead of spaces, no personal data, and never on links 
 - [facebookexternalhit: what this crawler is, and why your link preview is broken](guides/facebookexternalhit.md)
 - [UTM parameters: best practices that hold up with a team](guides/utm-parameters-best-practices.md)
 - [Universal links vs deep links: which one opens the app?](guides/universal-links-vs-deep-links.md)
+- [Static vs dynamic QR code: which one should you print?](guides/static-vs-dynamic-qr-code.md)
+- [301 vs 302 redirect: which one for short links and bio links?](guides/301-vs-302-redirect-for-links.md)
+- [Why your link shows more clicks than your site shows visits](guides/more-clicks-than-visits.md)
 
 ## Directories
 
