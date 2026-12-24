@@ -19,6 +19,7 @@ Prices and features come from each vendor's own pages, with the date they were r
 - [Crawler user agents](#crawler-user-agents)
 - [Link preview debuggers](#link-preview-debuggers)
 - [UTM naming that survives a team](#utm-naming-that-survives-a-team)
+- [Guides](#guides)
 - [Directories](#directories)
 - [Contributing](#contributing)
 
@@ -213,6 +214,14 @@ When the image does not show, check in this order: `og:image` is an absolute `ht
 | `utm_content` | The variant, for tests | `video-a` |
 
 Lowercase only, hyphens instead of spaces, no personal data, and never on links between your own pages: they overwrite the real source. Free helpers: [UTM Builder](https://linkscale.to/tools/utm-builder) and [URL Cleaner](https://linkscale.to/tools/url-cleaner), both ours.
+
+## Guides
+
+- [Error 403: disallowed_useragent, why Google sign-in fails inside Instagram and TikTok](guides/error-403-disallowed-useragent.md)
+- [What is fbclid, and is it safe to remove?](guides/what-is-fbclid.md)
+- [facebookexternalhit: what this crawler is, and why your link preview is broken](guides/facebookexternalhit.md)
+- [UTM parameters: best practices that hold up with a team](guides/utm-parameters-best-practices.md)
+- [Universal links vs deep links: which one opens the app?](guides/universal-links-vs-deep-links.md)
 
 ## Directories
 

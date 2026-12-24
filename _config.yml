@@ -1,0 +1,4 @@
+title: Awesome Link in Bio
+description: Link in bio tools compared, plus short technical guides on in-app browsers, deep links, link previews and tracking parameters.
+theme: jekyll-theme-primer
+exclude: [node_modules, test, scripts, package.json]
